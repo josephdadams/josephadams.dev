@@ -336,3 +336,24 @@ h1,h2,h3{
 .figure b{ display:block; font-family:var(--serif); font-weight:500; font-size:2.4rem; line-height:1 }
 .figure span{ display:block; margin-top:.5rem; font-family:var(--mono); font-size:.6875rem;
               letter-spacing:.09em; text-transform:uppercase; color:var(--muted) }
+
+/* Network Manager AI demo art */
+.ask-demo{
+  width:100%; max-width:340px; display:flex; flex-direction:column; gap:.7rem;
+  background:#0E1014; border-radius:12px; padding:1.1rem; border:1px solid #23262C;
+  font-size:.8125rem; line-height:1.45;
+}
+.ask-q{
+  align-self:flex-end; max-width:88%; margin:0;
+  background:#2A3442; color:#E6E9EE; border-radius:12px 12px 3px 12px; padding:.6rem .8rem;
+}
+.ask-a{
+  align-self:flex-start; max-width:96%;
+  background:#171A1F; color:#C9CDD4; border:1px solid #262A31;
+  border-radius:12px 12px 12px 3px; padding:.7rem .85rem;
+}
+.ask-a p{ margin:0 0 .4rem }
+.ask-a b{ color:#E6E9EE; font-weight:600 }
+.ask-a .dot{ display:inline-block; width:7px; height:7px; border-radius:50%; margin-right:.45rem; vertical-align:.08em }
+.dot-warn{ background:#F5A524 } .dot-bad{ background:#E5484D }
+.ask-meta{ margin:.55rem 0 0 !important; font-family:var(--mono); font-size:.625rem; letter-spacing:.06em; text-transform:uppercase; color:#71767F }

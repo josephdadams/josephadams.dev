@@ -1,6 +1,6 @@
 # josephadams.dev
 
-Personal site for Joseph Adams — software engineering and consulting, focused on
+Personal site for Joseph Adams — software engineering, focused on
 systems and API integration.
 
 Plain static HTML, CSS, and a little vanilla JavaScript. No build step, no framework,
@@ -32,7 +32,7 @@ Then open http://localhost:8000
 - **Live stats.** `main.js` pulls repo counts and star totals from the *public* GitHub API
   on page load (private repos are never returned). The numbers hard-coded in `index.html`
   are the fallback if the API is rate-limited or unreachable, so keep them roughly current.
-- **Project logos** live in `assets/img/`. Monochrome ones (ScriptLauncher, MIDI Bridge)
+- **Project logos** live in `assets/img/`. Monochrome ones (ScriptLauncher, MIDI Bridge, Ross Dashboard)
   carry the `logo-mono` class so they invert in dark mode; full-colour logos must not.
 - **Star badges** are optional per card. Add `<span class="stars" data-repo="repo-name">★ N</span>`
   and the JS keeps it current, hiding it automatically at zero stars.
